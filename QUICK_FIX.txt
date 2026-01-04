@@ -1,0 +1,73 @@
+═══════════════════════════════════════════════════════════════
+  PROBLEM: Why the App Won't Run
+═══════════════════════════════════════════════════════════════
+
+THE ISSUE:
+----------
+Your computer doesn't have "Node.js" installed. 
+Node.js is like a translator that lets your computer understand 
+and run the app code.
+
+Think of it like this:
+- Your app = A recipe (the code)
+- Node.js = The kitchen (needed to make the recipe work)
+- Without Node.js = No kitchen = Can't make the recipe
+
+═══════════════════════════════════════════════════════════════
+  SOLUTION: Install Node.js (Takes 5 minutes)
+═══════════════════════════════════════════════════════════════
+
+STEP 1: Download Node.js
+--------------------------
+1. Open your web browser (Chrome, Edge, etc.)
+2. Go to this website: https://nodejs.org/
+3. You'll see a big green button that says "Download Node.js (LTS)"
+4. Click that button - it will download a file
+
+STEP 2: Install Node.js
+------------------------
+1. Find the downloaded file (usually in your Downloads folder)
+   - It will be named something like: node-v20.x.x-x64.msi
+2. Double-click the file to open it
+3. Click "Next" on all the screens
+4. IMPORTANT: Make sure "Add to PATH" is checked (it usually is by default)
+5. Click "Install"
+6. Wait for it to finish (takes 1-2 minutes)
+7. Click "Finish"
+
+STEP 3: Restart Everything
+---------------------------
+1. Close ALL terminal/PowerShell windows
+2. Close Cursor (if you're using it)
+3. Restart your computer (or at least log out and log back in)
+
+STEP 4: Test if it Worked
+--------------------------
+1. Open a NEW PowerShell or Command Prompt
+2. Type: node --version
+3. Press Enter
+4. If you see a version number (like v20.11.0), it worked!
+5. If you see an error, restart your computer and try again
+
+STEP 5: Run the App
+-------------------
+After Node.js is installed, come back and ask me to run the app again.
+I'll run these commands:
+  npm install    (downloads all the app's parts)
+  npm run dev   (starts the app)
+
+═══════════════════════════════════════════════════════════════
+  ALTERNATIVE: If You Can't Install Node.js
+═══════════════════════════════════════════════════════════════
+
+If you cannot install Node.js (work computer restrictions, etc.),
+the app cannot run on your local machine. However, you can:
+
+1. Deploy it online (Vercel, Netlify) - I can help with this
+2. Use a different computer that has Node.js
+3. Ask your IT department to install Node.js
+
+═══════════════════════════════════════════════════════════════
+
+Need more help? The detailed guide is in: SETUP_GUIDE.md
+
